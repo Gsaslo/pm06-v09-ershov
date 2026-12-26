@@ -1,0 +1,16 @@
+{"at":"2026-12-24T11:24:58.7561346+00:00","kind":"started","detail":{"process":99824}}
+{"at":"2026-12-24T11:25:38.6846576+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":18.1359,"ids":[901,902,903]}}
+{"at":"2026-12-24T11:26:06.124682+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-12","status":200,"ms":2.9631,"ids":[901,902]}}
+{"at":"2026-12-24T11:26:21.6923416+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=abc","status":400,"ms":0.1876}}
+{"at":"2026-12-24T11:26:47.2187484+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":0.2762,"ids":[901,902,903]}}
+{"at":"2026-12-24T11:26:47.220687+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-10","status":200,"ms":0.2429,"ids":[]}}
+{"at":"2026-12-24T11:26:47.222028+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-14","status":200,"ms":0.1663,"ids":[901,902,903]}}
+{"at":"2026-12-24T11:26:47.2228806+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=bad","status":400,"ms":0.0088}}
+{"at":"2026-12-24T11:26:47.2242661+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-12","status":200,"ms":0.333,"ids":[901,902]}}
+{"at":"2026-12-24T11:28:44.9096446+00:00","kind":"started","detail":{"process":100284}}
+{"at":"2026-12-24T11:29:12.5225358+00:00","kind":"started","detail":{"process":98624}}
+{"at":"2026-12-24T11:29:40.4775469+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":500,"ms":1.1625,"error":"FileNotFoundException"}}
+{"at":"2026-12-24T11:29:49.7208255+00:00","kind":"health_error","detail":{"error":"FileNotFoundException"}}
+{"at":"2026-12-24T11:31:03.2319579+00:00","kind":"started","detail":{"process":101340}}
+{"at":"2026-12-24T11:31:08.61662+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":16.8822,"ids":[901,902,903]}}
+{"at":"2026-12-24T11:31:34.0811459+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":0.5627,"ids":[901,902,903]}}
